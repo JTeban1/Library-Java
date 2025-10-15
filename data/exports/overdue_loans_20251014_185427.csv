@@ -1,0 +1,4 @@
+Loan ID,Book ID,User ID,Loan Date,Expected Due Date,Days Overdue,Return Date,Status
+1,2,4,2025-09-24,2025-10-08,6,Not Returned,OVERDUE
+2,5,6,2025-09-19,2025-10-03,11,Not Returned,OVERDUE
+3,8,7,2025-09-14,2025-09-28,16,Not Returned,OVERDUE

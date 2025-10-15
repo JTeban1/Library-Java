@@ -1,0 +1,4 @@
+Book ID,Title,Author,ISBN,Publisher,Year Published,Genre,Availability Status
+1,"Clean Code: A Handbook of Agile Software Craftsmanship","Robert C. Martin","978-0132350884","Prentice Hall",2008,"Technology",AVAILABLE
+2,"The Pragmatic Programmer","Andrew Hunt, David Thomas","978-0201616224","Addison-Wesley",1999,"Technology",LOANED
+3,"Design Patterns: Elements of Reusable Object-Oriented Software","Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides","978-0201633610","Addison-Wesley",1994,"Technology",AVAILABLE
