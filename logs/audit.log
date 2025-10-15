@@ -1,0 +1,71 @@
+[2025-10-14 18:37:23] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 18:37:23] [testuser] [UNKNOWN] LOGIN_FAILED - Failed login attempt
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'The Great Gatsby' by F. Scott Fitzgerald
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] BOOK_UPDATE - Book updated: ID=5, 'To Kill a Mockingbird'
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] BOOK_DELETE - Book deleted: ID=10, '1984'
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] SEARCH_BOOK_TITLE - Search term: Java Programming
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] SEARCH_BOOK_AUTHOR - Search term: Robert Martin
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] LOAN_CREATE - Loan created: User ID=5, Book ID=3 ('Clean Code')
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] LOAN_RETURN - Book returned: Loan ID=15, Book ID=3 ('Clean Code')
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] LOAN_EXTEND - Loan extended: Loan ID=20, Extension=7 days
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] USER_CREATE - User created: Username='newuser', Role=MEMBER
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] USER_UPDATE - User updated: ID=8, Username='johndoe', Role=ASSISTANT
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] USER_DELETE - User deleted: ID=12, Username='olduser'
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: LOANS_REPORT
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: OVERDUE_REPORT
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] LOGOUT - User logged out
+[2025-10-14 18:37:23] [SYSTEM] [SYSTEM] ERROR_DATABASE_CONNECTION - Failed to connect to database: Connection timeout
+[2025-10-14 18:42:37] [admin] [UNKNOWN] LOGIN_FAILED - Failed login attempt
+[2025-10-14 18:42:46] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 18:42:51] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 18:42:59] [admin] [ADMIN] REPORT_GENERATED - Report type: LOANS_REPORT
+[2025-10-14 18:43:03] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 18:54:27] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: BOOKS_CSV_EXPORT - File: data/exports/books_20251014_185427.csv
+[2025-10-14 18:54:27] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: OVERDUE_LOANS_CSV_EXPORT - File: data/exports/overdue_loans_20251014_185427.csv
+[2025-10-14 19:08:49] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: BOOKS_CSV_EXPORT - File: data/exports/books_20251014_190849.csv
+[2025-10-14 19:08:49] [SYSTEM] [SYSTEM] REPORT_GENERATED - Report type: OVERDUE_LOANS_CSV_EXPORT - File: data/exports/overdue_loans_20251014_190849.csv
+[2025-10-14 19:16:36] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 19:16:51] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 19:16:56] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 19:16:59] [admin] [ADMIN] REPORT_GENERATED - Report type: MEMBERS_REPORT
+[2025-10-14 19:17:04] [admin] [ADMIN] REPORT_GENERATED - Report type: LOANS_REPORT
+[2025-10-14 19:17:10] [admin] [ADMIN] REPORT_GENERATED - Report type: OVERDUE_REPORT
+[2025-10-14 19:18:15] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 19:18:23] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_CSV_EXPORT - File: data/exports/books_20251014_191823.csv
+[2025-10-14 19:18:28] [admin] [ADMIN] REPORT_GENERATED - Report type: OVERDUE_LOANS_CSV_EXPORT - File: data/exports/overdue_loans_20251014_191828.csv
+[2025-10-14 19:23:01] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 19:23:07] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 19:23:44] [admin] [UNKNOWN] LOGIN_SUCCESS - User logged in successfully
+[2025-10-14 19:23:48] [admin] [ADMIN] REPORT_GENERATED - Report type: BOOKS_REPORT
+[2025-10-14 19:55:52] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 19:55:57] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'First Book' by Author One
+[2025-10-14 19:55:59] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-1234567890' for key 'books.isbn'
+[2025-10-14 19:56:04] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Design Patterns' by Gang of Four
+[2025-10-14 19:56:07] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Refactoring' by Martin Fowler
+[2025-10-14 19:56:10] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'The Hobbit' by J.R.R. Tolkien
+[2025-10-14 19:56:11] [SYSTEM] [SYSTEM] SEARCH_BOOK_TITLE - Search term: Design
+[2025-10-14 19:56:13] [SYSTEM] [SYSTEM] SEARCH_BOOK_AUTHOR - Search term: Tolkien
+[2025-10-14 19:56:14] [SYSTEM] [SYSTEM] SEARCH_BOOK_GENRE - Search term: Programming
+[2025-10-14 19:56:20] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Original Title' by Original Author
+[2025-10-14 19:56:24] [SYSTEM] [SYSTEM] BOOK_UPDATE - Book updated: ID=12, 'Updated Title'
+[2025-10-14 19:56:29] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Book to Delete' by Test Author
+[2025-10-14 19:56:35] [SYSTEM] [SYSTEM] BOOK_DELETE - Book deleted: ID=13, 'Book to Delete'
+[2025-10-14 20:34:05] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:35:54] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:37:10] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:37:54] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:37:58] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:38:39] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Duplicate entry '978-0132350884' for key 'books.isbn'
+[2025-10-14 20:42:54] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Unknown column 'availability_status' in 'field list'
+[2025-10-14 20:43:33] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Unknown column 'availability_status' in 'field list'
+[2025-10-14 20:43:37] [SYSTEM] [SYSTEM] ERROR_BOOK_CREATE - Error creating book: Unknown column 'availability_status' in 'field list'
+[2025-10-14 20:44:46] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 20:49:48] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 20:49:57] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 20:49:57] [SYSTEM] [SYSTEM] SEARCH_BOOK_TITLE - Search term: Clean Code
+[2025-10-14 20:54:20] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 20:54:29] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 20:54:29] [SYSTEM] [SYSTEM] SEARCH_BOOK_TITLE - Search term: Clean Code
+[2025-10-14 20:55:05] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
+[2025-10-14 21:06:12] [SYSTEM] [SYSTEM] BOOK_CREATE - Book created: 'Clean Code' by Robert C. Martin
