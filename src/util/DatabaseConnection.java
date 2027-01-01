@@ -26,22 +26,11 @@ public class DatabaseConnection {
      * Load database configuration from properties file
      */
     private static void loadConfiguration() {
-        // Check if test mode is enabled (for integration tests)
-        String testMode = System.getProperty("test.mode");
-        if ("true".equals(testMode)) {
-            DB_URL = System.getProperty("db.url", "jdbc:mysql://localhost:3306/library_db_test");
-            DB_USER = System.getProperty("db.username", "root");
-            DB_PASSWORD = System.getProperty("db.password", "admin");
-            
-            try {
-                Class.forName("com.mysql.cj.jdbc.Driver");
-                System.out.println("✓ Test database configuration loaded");
-            } catch (ClassNotFoundException e) {
-                System.err.println("⚠ MySQL JDBC Driver not found: " + e.getMessage());
-            }
+        // Never read application credentials in a test process.
+        if (LocalTestDatabase.requested()) {
             return;
         }
-        
+
         Properties props = new Properties();
         try {
             // Try to load from classpath
@@ -81,7 +70,12 @@ public class DatabaseConnection {
      * @throws SQLException if connection fails
      */
     public static Connection getConnection() throws SQLException {
-        System.out.println("🔌 Connecting to database: " + DB_URL);
+        if (LocalTestDatabase.requested()) {
+            return LocalTestDatabase.connect();
+        }
+        if (DB_URL == null) {
+            throw new SQLException("Application database configuration is missing");
+        }
         return DriverManager.getConnection(DB_URL, DB_USER, DB_PASSWORD);
     }
     

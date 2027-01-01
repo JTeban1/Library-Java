@@ -35,7 +35,6 @@ public class BookManagementIntegrationTest {
         
         // Configure test database
         TestDatabaseConfig.useTestDatabase();
-        TestDatabaseConfig.createTestDatabase();
         TestDatabaseConfig.setupSchema();
         
         // Initialize components (like App.java does)

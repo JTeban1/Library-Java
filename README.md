@@ -124,7 +124,7 @@ Template/
 ## 🚀 Quick Start
 
 ### **Prerequisites**
-- JDK 8 or higher
+- JDK 17 or higher
 - MySQL Server 8.0+
 - MySQL credentials with database creation privileges
 
@@ -144,13 +144,14 @@ source sql/seed.sql
 ```
 
 ### **3. Configure Database Connection**
-Edit `src/config/database.properties`:
-```properties
-db.url=jdbc:mysql://localhost:3306/library_db
-db.username=root
-db.password=your_password
-db.driver=com.mysql.cj.jdbc.Driver
+Copy the local-only template and supply a restricted account for your local database:
+
+```bash
+cp src/config/database.properties.example src/config/database.properties
 ```
+
+Edit the ignored file with local settings; never commit real credentials. After
+compilation copy it to the classpath: `mkdir -p bin/config && cp src/config/database.properties bin/config/`.
 
 ### **4. Compile the Application**
 ```bash
@@ -178,23 +179,19 @@ The project includes **integration tests** that validate the complete system flo
 
 ### **Run Tests**
 ```bash
-# Quick start
-./run_integration_tests.sh
-
-# Or manually
-javac -d bin -cp "bin:lib/mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar:lib/junit/lib/junit5/*" \
-  tests/config/TestDatabaseConfig.java tests/integration/BookManagementIntegrationTest.java
-
-java -Dtest.mode=true -jar lib/junit/lib/junit5/junit-platform-console-standalone-1.10.0.jar \
-  --class-path bin:lib/mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar --scan-class-path
+bash run_integration_tests.sh --guards-only
+bash run_integration_tests.sh
 ```
+
+The full suite starts its own disposable local MySQL container. See
+[`docs/TESTING.md`](docs/TESTING.md) for prerequisites and dependency setup.
 
 ### **Current Test Coverage**
 - ✅ **Book Creation Flow** - Complete integration test validating Controller → Service → DAO → Database
 
 ### **Test Architecture**
 - Uses **real components** (no mocks)
-- Separate **test database** (`library_db_test`)
+- A newly generated test schema in a disposable MySQL container
 - Automatic cleanup between tests
 - JUnit 5 (Jupiter) framework
 
@@ -405,11 +402,10 @@ javac -d bin -cp "lib/mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar" src/*
 ```
 
 **Tests Failing**
-```bash
-# Clean test database
-mysql -h168.119.183.3 -P3307 -uroot -p'password' \
-  -e "DROP DATABASE IF EXISTS library_db_test;"
-```
+
+Run `bash run_integration_tests.sh --guards-only` to check configuration; the
+full runner creates a new container each run. Do not issue manual DROP commands
+against an existing database.
 
 > 📖 **More solutions:** See [`docs/HOW_TO_RUN.md`](docs/HOW_TO_RUN.md) and [`docs/TESTING.md`](docs/TESTING.md)
 

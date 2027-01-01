@@ -31,3 +31,6 @@ lib/
 
 .properties
 tests/config/test-database.properties
+
+# Local application credentials (copy database.properties.example)
+/src/config/database.properties

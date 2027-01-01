@@ -1,0 +1,9 @@
+# Local development only. Create a restricted application user in your local database.
+# Copy to database.properties (ignored by Git) and set your own local credentials.
+db.driver=com.mysql.cj.jdbc.Driver
+db.host=127.0.0.1
+db.port=3306
+db.database=library_db
+db.username=library_app
+db.password=REPLACE_WITH_LOCAL_PASSWORD
+db.url=jdbc:mysql://127.0.0.1:3306/library_db
